@@ -1,5 +1,2 @@
-Zoznam nápojov:
-Voda
-Dzus
-Vino
-Cola
+Napoje: Víno, Pivo, Kofola
+Janko: Džús

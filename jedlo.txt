@@ -1,5 +1,2 @@
-Zoznam jedál:
-Vyvar
-Maso
-Ryza
-Kolace
+Jedlo: Rezne, Zemiakovy salat
+Janko: Palacinky
